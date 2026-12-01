@@ -51,7 +51,7 @@ Visiting positions
 
 Publications and working papers
 ======
-**Refereed journal articles**
+**Peer-reviewed journal articles**
 * Sleiman, Y., Grasso, M., Pattie, C., Serra, L., & Hofer, C. (2026). "Polarising punchlines: The influence of intergroup humour on affective political polarisation." *Political Studies*, advance online publication. [https://doi.org/10.1177/00323217261496123](https://doi.org/10.1177/00323217261496123){: target="_blank"}
 
 **In preparation**
