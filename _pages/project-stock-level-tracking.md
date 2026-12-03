@@ -3,7 +3,7 @@ layout: single
 title: "S&P 500 index tracking and performance attribution: a point-in-time benchmark, a long-only mandate, and its active return by sector"
 permalink: /projects/stock-level-tracking/
 author_profile: true
-og_image: og-project-stock-level-tracking.png?v=20261203
+og_image: og-project-stock-level-tracking.png?v=20261203b
 description: "Rebuilds the S&P 500 month by month from the list of members kept by the Center for Research in Security Prices (CRSP), at a tracking error of 11.5 basis points a year from 1926 to 2024 against CRSP's own return of the same list, and runs a long-only index-tracking mandate on it from 1999 to 2024, with its active return attributed by sector. Under the four covariance estimators the mandate realises 78.9 to 83.6 basis points a year of tracking error, and each estimator forecasts less: the realised active return is 48 to 85 per cent more volatile than forecast. Index changes require 11.4 per cent of the turnover under the Ledoit-Wolf estimator."
 ---
 
