@@ -1,0 +1,1 @@
+{% for s in site.data.research.listed %}{% unless s == include.except %}{% capture f %}research-card-{{ s }}.html{% endcapture %}{% include {{ f }} picture=include.picture %}{% endunless %}{% endfor %}
