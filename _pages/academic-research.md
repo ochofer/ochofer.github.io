@@ -3,7 +3,8 @@ layout: archive
 title: "Academic research"
 permalink: /academic-research/
 author_profile: true
-description: "His academic research examines how the structures that surround people, online information environments on one hand and residential neighbourhoods on the other, condition political attitudes during periods of democratic stress."
+og_image: og-academic-research.png?v=20261203
+description: "He works with causal-inference designs applied to panel data and survey experiments, complemented by geospatial analysis at fine spatial scales."
 ---
 
 {% include base_path %}
