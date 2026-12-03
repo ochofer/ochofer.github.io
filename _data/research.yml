@@ -1,0 +1,9 @@
+# The research projects listed on carlohofer.com, in this order: on Investment research (/projects/), on the home page
+# and in the Other projects block of each project page. The card of each entry is _includes/research-card-<entry>.html.
+listed:
+  - optimal-vs-naive-diversification
+  - risk-models-for-index-tracking
+  - volatility-managed-portfolios
+  - climate-risk-equity-signal
+  - stock-level-tracking
+  - ml-return-prediction-backtest-overfitting
