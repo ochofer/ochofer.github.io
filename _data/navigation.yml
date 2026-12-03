@@ -3,14 +3,14 @@ main:
   - title: "Investment research"
     url: /projects/
 
+  - title: "Academic research"
+    url: /academic-research/
+
   - title: "Portfolio"
     url: /projects/rules-based-portfolio/
 
   - title: "Publications"
     url: /publications/
-
-  - title: "Academic CV"
-    url: /cv/
 
   - title: "Talks"
     url: /talks/
