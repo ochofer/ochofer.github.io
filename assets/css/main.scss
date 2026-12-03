@@ -203,6 +203,8 @@ a:hover {
 .pcard__title a { color: $ch-navy; text-decoration: none; }
 .pcard__title a:hover { text-decoration: underline; }
 .pcard .pcard__text { color: $ch-muted; font-size: .86em; line-height: 1.5; }
+.pcard .pcard__status, .pstatus { font-size: .8em; font-weight: 600; color: $ch-navy; }
+.pstatus { margin: 0 0 .6rem; }
 .pcard__body .pcard__links { margin-bottom: 0; }
 .pcard .btn, .plinks .btn { margin: .3rem .4rem 0 0; text-decoration: none !important; }
 @media (max-width: 640px) {
