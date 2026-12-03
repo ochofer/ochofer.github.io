@@ -47,4 +47,4 @@ Carlo's PhD, supervised by [Prof. Vincenzo Bove](https://warwick.ac.uk/fac/soc/p
 
 **Methods.** Causal inference with panel data · Survey experiments · Geospatial methods · Portfolio optimisation and simulation
 
-For a full list of work, see [Investment research](/projects/), [Publications](/publications/) and the [Academic CV](/cv/).
+For a full list of work, see [Investment research](/projects/), [Academic research](/academic-research/), [Publications](/publications/) and the [Academic CV](/cv/).
