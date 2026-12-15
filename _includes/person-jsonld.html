@@ -1,0 +1,38 @@
+{% comment %} Who this site is about, for search engines. The home page is marked as his profile page. {% endcomment %}
+{% capture person_ld %}
+    "@type": "Person",
+    "@id": "https://www.carlohofer.com/#person",
+    "name": "Carlo Hofer",
+    "alternateName": ["Otto Carlo Hofer", "Otto C. Hofer"],
+    "url": "https://www.carlohofer.com/",
+    "image": "https://www.carlohofer.com/images/carlo-hofer.jpg",
+    "jobTitle": "Quantitative researcher",
+    "description": "Quantitative researcher. Investment research in Python, and causal inference with panel and geospatial data. PhD, University of Warwick (2026).",
+    "homeLocation": { "@type": "Place", "name": "Amsterdam, the Netherlands" },
+    "alumniOf": [
+      { "@type": "CollegeOrUniversity", "name": "University of Warwick", "sameAs": "https://warwick.ac.uk/" },
+      { "@type": "CollegeOrUniversity", "name": "Ca' Foscari University of Venice", "sameAs": "https://www.unive.it/" },
+      { "@type": "CollegeOrUniversity", "name": "Technical University of Munich", "sameAs": "https://www.tum.de/" }
+    ],
+    "knowsAbout": ["Quantitative investment research", "Portfolio optimisation", "Risk models", "Out-of-sample backtesting", "Benchmark construction", "Causal inference", "Econometrics", "Panel data analysis", "Geospatial data analysis", "Python"],
+    "sameAs": [
+      "https://www.linkedin.com/in/carlo-hofer",
+      "https://github.com/ochofer",
+      "https://orcid.org/0009-0007-4786-2731",
+      "https://scholar.google.com/citations?user=7JGqdd8AAAAJ",
+      "https://www.researchgate.net/profile/Carlo-Hofer",
+      "https://www.qmul.ac.uk/politics/staff/profiles/hofercarlo.html"
+    ]
+{% endcapture %}
+<script type="application/ld+json">
+{% if page.url == "/" %}  {
+    "@context": "https://schema.org",
+    "@type": "ProfilePage",
+    "url": "https://www.carlohofer.com/",
+    "mainEntity": {
+{{ person_ld }}    }
+  }
+{% else %}  {
+    "@context": "https://schema.org",
+{{ person_ld }}  }
+{% endif %}</script>
