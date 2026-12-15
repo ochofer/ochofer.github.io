@@ -1,8 +1,10 @@
 ---
 permalink: /
 title: "About"
+seo_title: "Carlo Hofer, quantitative researcher"
 og_title: "Carlo Hofer"
-excerpt: "Quantitative researcher. Postdoctoral Research Associate at Queen Mary University of London."
+excerpt: "Quantitative researcher in Amsterdam. Investment research in Python on portfolio optimisation, risk models and backtesting. Causal inference with panel data."
+description: "Quantitative researcher in Amsterdam. Investment research in Python on portfolio optimisation, risk models and backtesting. Causal inference with panel data."
 author_profile: true
 redirect_from:
   - /about/
